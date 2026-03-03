@@ -15,13 +15,21 @@ function App() {
       <main id="main-content"> {/* Sayfada sadece bir tane main olmalı [cite: 83, 153] */}
         <h1>Osman Kerim Ogutcu - Kişisel Portfolyo</h1>
         <section id="hakkimda">
-          <h2>Hakkimda</h2> {/* Her section bir başlık ile başlamalı [cite: 86, 152] */}
-          <p>Ben Osman Kerim Ogutcu, 230541048 numarali Yazilim Muhendisligi bolumu ogrencisiyim.</p>
-         <figure>
-  <img src="https://via.placeholder.com/150" alt="Osman Kerim Ogutcu'nun profil fotoğrafi" />
-  <figcaption>Osman Kerim Ogutcu</figcaption>
-</figure>
-        </section>
+  <h2>Hakkimda</h2>
+  
+  {/* Yeni kapsayıcı: Flexbox ile yönetmek için */}
+  <div className="about-content">
+    <figure>
+      <img src="/profil.jpg" alt="Osman Kerim Ögütçü profil fotoğrafı" />
+      <figcaption>Geliştirici: Osman Kerim Ögütçü</figcaption>
+    </figure>
+    
+    <div className="text-content">
+      <p>Merhaba! Ben modern web teknolojileriyle ilgilenen bir geliştiriciyim. React, Node.js ve responsive tasarım konularında kendimi geliştiriyorum.</p>
+      {/* İstersen buraya 'Yeteneklerim' listesi de ekleyebilirsin */}
+    </div>
+  </div>
+</section>
 
         <section id="projeler">
   <h2>Projelerim</h2>
