@@ -24,12 +24,31 @@ function App() {
         </section>
 
         <section id="projeler">
-          <h2>Projelerim</h2>
-          <article> {/* Bağımsız içerikler için article kullanılır [cite: 88, 89] */}
-            <h3>Proje 1</h3>
-            <p>Proje açiklamasi buraya gelecek.</p>
-          </article>
-        </section>
+  <h2>Projelerim</h2>
+  
+  {/* Grid Kapsayıcısı: Tüm kartları tutar */}
+  <div className="project-grid">
+    
+    {/* 1. Proje Kartı */}
+    <article className="project-card">
+      <h3>Proje 1</h3>
+      <p>React ve CSS Grid kullanarak geliştirdiğim modern web arayüzü.</p>
+    </article>
+
+    {/* 2. Proje Kartı */}
+    <article className="project-card">
+      <h3>Proje 2</h3>
+      <p>Mobil uyumlu ve erişilebilir form tasarım örneği.</p>
+    </article>
+
+    {/* 3. Proje Kartı */}
+    <article className="project-card">
+      <h3>Proje 3</h3>
+      <p>API entegrasyonu içeren dinamik veri uygulaması.</p>
+    </article>
+
+  </div>
+</section>
 
         <section id="iletisim">
           <h2>Iletisim</h2>
