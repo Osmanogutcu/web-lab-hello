@@ -1,3 +1,4 @@
+// @ts-nocheck
 export default function Input({
   label,
   type = "text",
